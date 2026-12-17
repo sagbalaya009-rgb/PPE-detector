@@ -1,0 +1,28 @@
+{
+    "total_images": 1000,
+    "expected_images": 1000,
+    "readable_images": 1000,
+    "annotation_files": 1000,
+    "valid_bounding_boxes": 14863,
+    "splits": {
+        "train": 800,
+        "val": 200
+    },
+    "class_distribution": {
+        "helmet": 1576,
+        "gloves": 1929,
+        "vest": 1816,
+        "boots": 2484,
+        "goggles": 751,
+        "person": 2443,
+        "no_helmet": 813,
+        "no_goggle": 347,
+        "no_gloves": 1042,
+        "no_boots": 747,
+        "forklift": 348,
+        "no_vest": 567
+    },
+    "total_issues": 0,
+    "issue_summary": {},
+    "visual_samples": 22
+}
