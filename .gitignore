@@ -1,0 +1,32 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datasets
+datasets/raw/
+datasets/processed/
+datasets/annotations/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+checkpoints/
+
+# Generated files
+outputs/
+logs/
+
+# Credentials
+.env
+.env.*
+*.pem
+
+# Testing cache
+.pytest_cache/
+
+# Windows files
+Thumbs.db
+Desktop.ini
