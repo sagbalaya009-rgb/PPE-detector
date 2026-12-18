@@ -1,0 +1,63 @@
+{
+  "experiment": "Helmet/no-helmet crop classification",
+  "source": "User-reported completed local terminal run; not independently reproduced",
+  "initial_weights": "random",
+  "train_samples": 1916,
+  "validation_samples": 473,
+  "train_class_counts": {
+    "helmet": 1282,
+    "no_helmet": 634
+  },
+  "trainable_parameters": 56450,
+  "batch_size": 16,
+  "epochs": [
+    {
+      "epoch": 1,
+      "training_loss": 0.4267,
+      "validation_accuracy_percent": 88.37,
+      "balanced_accuracy_percent": 87.04,
+      "helmet_recall_percent": 92.52,
+      "no_helmet_recall_percent": 81.56,
+      "elapsed_seconds": 44.2
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.2258,
+      "validation_accuracy_percent": 87.53,
+      "balanced_accuracy_percent": 84.18,
+      "helmet_recall_percent": 97.96,
+      "no_helmet_recall_percent": 70.39,
+      "elapsed_seconds": 40.6
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.2085,
+      "validation_accuracy_percent": 91.12,
+      "balanced_accuracy_percent": 91.76,
+      "helmet_recall_percent": 89.12,
+      "no_helmet_recall_percent": 94.41,
+      "elapsed_seconds": 37.1
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.1965,
+      "validation_accuracy_percent": 91.33,
+      "balanced_accuracy_percent": 90.4,
+      "helmet_recall_percent": 94.22,
+      "no_helmet_recall_percent": 86.59,
+      "elapsed_seconds": 39.3
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.1867,
+      "validation_accuracy_percent": 91.33,
+      "balanced_accuracy_percent": 90.95,
+      "helmet_recall_percent": 92.52,
+      "no_helmet_recall_percent": 89.39,
+      "elapsed_seconds": 35.1
+    }
+  ],
+  "best_epoch": 3,
+  "checkpoint": "checkpoints/helmet_cnn_best.pth",
+  "limitations": "Validation set used for checkpoint selection; not independent test. Model classifies annotated crops, not full images. Not a workplace safety system."
+}
