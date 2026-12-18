@@ -1,0 +1,57 @@
+{
+  "source": "User-reported local terminal output; not independently rerun",
+  "training_samples": 1916,
+  "validation_samples": 473,
+  "trainable_parameters": 56450,
+  "initial_weights": "random",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4267,
+      "val_accuracy": 88.37,
+      "balanced_accuracy": 87.04,
+      "helmet_recall": 92.52,
+      "no_helmet_recall": 81.56,
+      "seconds": 44.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2258,
+      "val_accuracy": 87.53,
+      "balanced_accuracy": 84.18,
+      "helmet_recall": 97.96,
+      "no_helmet_recall": 70.39,
+      "seconds": 40.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2085,
+      "val_accuracy": 91.12,
+      "balanced_accuracy": 91.76,
+      "helmet_recall": 89.12,
+      "no_helmet_recall": 94.41,
+      "seconds": 37.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1965,
+      "val_accuracy": 91.33,
+      "balanced_accuracy": 90.4,
+      "helmet_recall": 94.22,
+      "no_helmet_recall": 86.59,
+      "seconds": 39.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1867,
+      "val_accuracy": 91.33,
+      "balanced_accuracy": 90.95,
+      "helmet_recall": 92.52,
+      "no_helmet_recall": 89.39,
+      "seconds": 35.1
+    }
+  ],
+  "best_epoch": 3,
+  "best_balanced_accuracy": 91.76,
+  "limitation": "Classification of ground-truth crops, not full-image object detection."
+}
